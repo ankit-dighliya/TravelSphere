@@ -9,6 +9,7 @@ import healthRoutes from "./routes/health.routes.js";
 import destinationRoutes from "./routes/destination.routes.js";
 import destinationDetailsRoutes from "./routes/destinationDetails.routes.js";
 import featuredDestinationsRoutes from "./routes/featuredDestinations.routes.js";
+import destinationSuggestionsRoutes from "./routes/destinationSuggestions.routes.js";
 
 import notFoundMiddleware from "./middleware/notFound.middleware.js";
 import errorMiddleware from "./middleware/error.middleware.js";
@@ -55,6 +56,8 @@ app.use("/api/v1", healthRoutes);
 
 // Destination routes
 app.use("/api/v1/destinations/featured", featuredDestinationsRoutes);
+app.use("/api/v1/destinations/suggestions", destinationSuggestionsRoutes);
+
 app.use("/api/v1/destinations", destinationDetailsRoutes);
 app.use("/api/v1/destinations", destinationRoutes);
 
